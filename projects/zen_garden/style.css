@@ -131,7 +131,7 @@ img {
   width: 18rem;
 }
 
-/* ---- Main nav: flex row of big buttons with CSS-only drop-downs ---- */
+
 
 #main-nav {
   grid-area: nav;
@@ -234,7 +234,7 @@ main {
   align-self: start;
 }
 
-/* Events and Quick Links are neon-bordered panels */
+/* evets n quick linksk are neon-bordered panels */
 #events,
 #quick-links {
   padding: 1.25rem;
@@ -295,7 +295,7 @@ main {
   font-size: 2.5rem;
   color: #ff5fae;
   text-shadow: 0 0 10px #ff2e93;
-  animation: neon-glow 3s ease-in-out infinite alternate;
+  
 }
 
 #hero .hero-text p {
@@ -321,6 +321,101 @@ main {
   border-color: #ff2e93;
 }
 
+/*news */
+#news h2 {
+  margin-bottom: 1.25rem;
+}
+
+/* A reactive grid: as many columns as fit, each at least 15rem wide */
+#news .card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.25rem;
+}
+
+#news .card {
+  padding: 1rem;
+  background-color: #1c0a40;
+  border: 2px solid #19e3e8;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 12px rgba(25, 227, 232, 0.4);
+}
+
+/* very second card gets a pink border instead of cyan.
+   :nth-child(even) picks the 2nd, 4th, 6th... item in a group. */
+#news .card:nth-child(even) {
+  border-color: #ff2e93;
+  box-shadow: 0 0 12px rgba(255, 46, 147, 0.5);
+}
+
+
+#news .card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+#news .card h3 {
+  margin-top: 0.9rem;
+}
+
+#news .card h3 a {
+  color: #fff4fb;
+}
+
+#news .card h3 a:hover {
+  color: #ffe45e;
+}
+
+#news .card .date {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #ffe45e;
+}
+
+#news .card p:last-child {
+  margin-bottom: 0;
+}
+
+/*events*/
+.event-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* the orange bar on the left works like a neon ticket stub */
+.event {
+  margin-bottom: 1rem;
+  padding: 0.25rem 0 0.25rem 0.9rem;
+  border-left: 6px solid #ff8a3d;
+}
+
+.event:last-child {
+  margin-bottom: 0;
+}
+
+.event-date {
+  margin: 0;
+  font-weight: 700;
+  color: #ffe45e;
+}
+
+.event h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.event h3 a {
+  color: #fff4fb;
+}
+
+.event h3 a:hover {
+  color: #ffe45e;
+}
 
 
 
