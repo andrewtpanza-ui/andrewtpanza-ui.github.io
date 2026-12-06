@@ -204,6 +204,61 @@ img {
   background-color: #ff2e93;
   color: #12072b;
 }
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas:
+    "hero hero"
+    "news events"
+    "news links";
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+}
+
+#hero {
+  grid-area: hero;
+}
+
+#news {
+  grid-area: news;
+}
+
+#events {
+  grid-area: events;
+  align-self: start;
+}
+
+#quick-links {
+  grid-area: links;
+  align-self: start;
+}
+
+/* Events and Quick Links are neon-bordered panels */
+#events,
+#quick-links {
+  padding: 1.25rem;
+  background-color: #1c0a40;
+  border: 2px solid #ff8a3d;
+  border-radius: 0.75rem;
+  box-shadow: 0 0 14px rgba(255, 138, 61, 0.45);
+}
+
+#quick-links {
+  border-color: #19e3e8;
+  box-shadow: 0 0 14px rgba(25, 227, 232, 0.45);
+}
+
+#events h2,
+#quick-links h2 {
+  font-size: 1.9rem;
+}
+
+.more-link {
+  margin: 1.25rem 0 0;
+  font-weight: 700;
+}
+
 
 
 
