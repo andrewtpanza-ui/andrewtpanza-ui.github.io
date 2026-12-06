@@ -187,4 +187,23 @@ img {
   border-radius: 0.5rem;
   box-shadow: 0 0 18px rgba(25, 227, 232, 0.5);
 }
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+  display: block;
+}
+
+.submenu a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  color: #fff4fb;
+  text-decoration: none;
+  border-radius: 0.3rem;
+}
+
+.submenu a:hover {
+  background-color: #ff2e93;
+  color: #12072b;
+}
+
+
 
