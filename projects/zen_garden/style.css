@@ -78,3 +78,43 @@ img {
 #disclaimer a:focus {
   outline-color: #12072b;
 }
+/*now the skip content*/
+#skip-link {
+  position: absolute;
+  left: -9999px;
+}
+/*header*/
+#site-header {
+  display: grid;
+  grid-template-areas:
+    "utility"
+    "branding"
+    "nav";
+  /*since  z-index only works on positioned elements. this puts the header
+     and its drop-down menus in front of the main content below it. */
+  position: relative;
+  z-index: 20;
+  background-color: #12072b;
+  border-bottom: 4px solid #ff2e93;
+  box-shadow: 0 6px 20px rgba(255, 46, 147, 0.45);
+}
+
+/* sunset gradient (yellow to orange to pink) */
+
+#utility-nav {
+  grid-area: utility;
+  padding: 0.25rem 1rem;
+  background-image: linear-gradient(90deg, #ffe45e, #ff8a3d, #ff2e93);
+}
+
+/* flex row: the links sit in a row at the right edge */
+#utility-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
