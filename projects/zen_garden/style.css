@@ -552,4 +552,96 @@ main {
   font-weight: 700;
   color: #ffe45e;
 }
+/* media viewport small screens */
+@media (max-width: 50rem) {
+
+  /* utility bar: center the links */
+  #utility-nav ul {
+    justify-content: center;
+  }
+
+  
+  #branding {
+    padding: 1rem;
+  }
+
+  #logo img {
+    width: 14rem;
+  }
+
+  /* dro pdown menus don't work oon phones so we have to put ts*/
+  .submenu,
+  .menu-item:hover .submenu,
+  .menu-item:focus-within .submenu {
+    display: none;
+  }
+
+  /* Menu buttons: two per row, bigger touch targets */
+  .menu-item {
+    flex: 1 1 40%;
+  }
+
+
+  .menu-item > a {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  
+  main {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "hero"
+      "news"
+      "events"
+      "links";
+    padding: 1rem;
+  }
+
+  #events,
+  #quick-links {
+    align-self: stretch;
+  }
+
+  #hero {
+    grid-template-areas:
+      "image"
+      "text";
+  }
+
+  #hero .hero-image {
+    grid-area: image;
+    height: 35vh;
+    min-height: 12rem;
+  }
+
+  #hero .hero-text {
+    grid-area: text;
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    background-color: #1c0a40;
+    border: none;
+    border-top: 3px solid #19e3e8;
+    border-radius: 0;
+  }
+
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  #site-footer {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "school"
+      "district"
+      "nav"
+      "social"
+      "legal";
+    padding: 1.5rem 1rem;
+  }
 
