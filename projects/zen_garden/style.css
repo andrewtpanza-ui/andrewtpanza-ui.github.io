@@ -301,7 +301,7 @@ main {
 #hero .hero-text p {
   font-size: 1.1rem;
 }
-
+/*Wanted to add animation for this button*/
 .button {
   display: inline-block;
   padding: 0.85rem 1.75rem;
@@ -313,12 +313,15 @@ main {
   border: 3px solid #ffe45e;
   border-radius: 2rem;
   box-shadow: 0 0 14px #ff2e93;
+  transition: transform 0.6s ease-in-out;
+
 }
 
 .button:hover {
   background-color: #ffe45e;
   color: #12072b;
   border-color: #ff2e93;
+  transform: rotate(360deg);/*this will make it spin when it is hovered*/
 }
 
 /*news */
@@ -645,5 +648,4 @@ main {
     padding: 1.5rem 1rem;
   }
 }
-/*animation bc why not*/
 
